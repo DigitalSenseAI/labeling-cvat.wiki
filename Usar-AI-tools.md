@@ -2,7 +2,7 @@ Ahora, con el comando 5.b. de la instalación solo buildeamos con las capacidade
 
 Instalar Nuclio:
 
-1. `wget [https://github.com/nuclio/nuclio/releases/download/](https://github.com/nuclio/nuclio/releases/download/)1.13.0/nuctl-1.13.0-linux-amd64`
+1. `wget [https://github.com/nuclio/nuclio/releases/download/](https://github.com/nuclio/nuclio/releases/download/)1.13.0/nuctl-1.13.0-linux-amd64)`
 2. Pedirle al tío o a Mati que tire un sudo:
     1. `pwd`
     2. pasarle el path al tío o a Mati
