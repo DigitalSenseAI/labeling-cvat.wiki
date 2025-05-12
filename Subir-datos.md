@@ -8,3 +8,4 @@ solo se puede dividir en jobs en el momento de creacion de la task, despues olvi
 
 lo que vimos el otro día del propagate es lo mismo que hace el track de cuando haces la shape pero lo hace para todas las imagenes, no te deja elegir para cuantas, *quizas en algun lado se pueda configurar*
 de todas formas a las mascaras solo se les permite con el propagate, no tienen ese track
+
