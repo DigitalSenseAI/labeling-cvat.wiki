@@ -4,8 +4,8 @@ Pre-requisites:
 
 - Docker
 - Google Chrome
-1. `git clone https://github.com/cvat-ai/cvat`
-2. `cd cvat`
+1. `git clone --recurse-submodules git@github.com:DigitalSenseAI/labeling-cvat.git`
+2. `cd labeling-cvat`
 3. Creo archivo **.env** **que va a definir la variable de entorno con la IP del servidor, este archivo se corre cada vez que se levanta el Docker de CVAT, segurando que esa variable de estado siempre esté bien definida:
     
     `nano .env`
